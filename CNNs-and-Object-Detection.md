@@ -1,3 +1,2 @@
-# CNNs and Object Detection
 
 
