@@ -28,6 +28,8 @@ CNNs are able to learn and identify complex patterns in images and have been use
 
 **Mask R-CNN**
 
+To understand Mask R-CNN and its predecessors, check out this [medium article](https://medium.com/@umerfarooq_26378/from-r-cnn-to-mask-r-cnn-d6367b196cfd).
+
 ![image](https://user-images.githubusercontent.com/46784904/232347103-f80c49f9-0d73-4d45-a279-806ba0a775ef.png)
 
 
